@@ -14,7 +14,7 @@ export default function About() {
       </p>
 
       <div className="tmdb-logo">
-        <img src={tmdbLogo} alt="TMDb Logo" width="140" />
+        <img src={tmdbLogo} alt="TMDb Logo" />
       </div>
      
     </div>
